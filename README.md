@@ -1,6 +1,24 @@
-# flaskapi1
+<p align="center">
+  <img src="assets/logo.png" alt="flaskapi1" width="128" />
+</p>
 
-Small local Flask service, plus two standalone scripts that call a Hugging Face model.
+<h1 align="center">flaskapi1</h1>
+
+<p align="center">Small local Flask service, plus two standalone scripts that call a Hugging Face model.</p>
+
+<p align="center">
+  <a href="#readme-en"><img alt="English" src="https://img.shields.io/badge/English-EN-0F766E?style=for-the-badge" /></a>
+  <a href="#readme-de"><img alt="Deutsch" src="https://img.shields.io/badge/Deutsch-DE-0F766E?style=for-the-badge" /></a>
+  <a href="#readme-zh"><img alt="中文" src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-ZH-0F766E?style=for-the-badge" /></a>
+</p>
+
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-Flask-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img alt="version" src="https://img.shields.io/badge/version-n%2Fa-0F172A?style=flat-square" />
+  <img alt="status" src="https://img.shields.io/badge/status-demo-0369A1?style=flat-square" />
+</p>
+
+<a id="readme-en"></a>
 
 ## English
 
@@ -62,6 +80,8 @@ curl -X POST http://127.0.0.1:5000/api/echo -H "Content-Type: application/json" 
 - The model scripts download remote content on first use. This repository stores no token.
 - `trans1.py` is a generation demo, not an API route.
 
+<a id="readme-de"></a>
+
 ## Deutsch
 
 ### Überblick
@@ -121,6 +141,8 @@ curl -X POST http://127.0.0.1:5000/api/echo -H "Content-Type: application/json" 
 - `test_hf.py` deaktiviert die TLS-Zertifikatsprüfung. Dieses Muster nicht in andere Werkzeuge übernehmen.
 - Die Modellskripte laden beim ersten Lauf entfernte Inhalte herunter. Ein Token liegt in diesem Repository nicht.
 - `trans1.py` ist eine Generierungsprobe, keine API-Route.
+
+<a id="readme-zh"></a>
 
 ## 中文
 
